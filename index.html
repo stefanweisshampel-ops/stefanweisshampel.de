@@ -139,6 +139,13 @@ td a{color:inherit;text-underline-offset:3px}
 @media (prefers-reduced-motion:no-preference){.rig{animation:drive 9s linear infinite}}
 @keyframes drive{from{transform:translateX(-420px)}to{transform:translateX(820px)}}
 
+.news{background:var(--paper)}
+.news article{max-width:70ch}
+.news h2{margin-bottom:6px}
+.news time{display:block;color:var(--soft);font-size:14px;margin-bottom:20px}
+.news h3{margin:26px 0 8px}
+.news a{color:var(--teal-ink);font-weight:600;text-underline-offset:3px}
+.news ul{padding-left:1.2em;margin:0 0 1em}.news li{margin-bottom:6px}
 /* Kontakt */
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .li-card{display:flex;gap:18px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:10px;text-decoration:none}
@@ -312,6 +319,28 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   </div>
 </section>
 
+<section class="band news" id="mitteilung" aria-labelledby="n-h">
+  <div class="wrap">
+    <article>
+      <h2 id="n-h">Gespann-Lader kommt in den Play Store</h2>
+      <time datetime="2026-12-27">27. Dezember 2026</time>
+      <p>Gespann-Lader kommt in den Play Store. Das wird notwendig, weil Google das <a href="https://developer.android.com/developer-verification/guides" rel="noopener">Sideloading von Apps ab 2027</a> viel komplizierter macht. Deshalb läuft gerade ein Alpha-Test der App. Vielen Dank an alle, die mich dabei schon unterstützen. Gerne können sich noch mehr Personen beteiligen, damit wir mehr Bugs finden. Schon jetzt blockiert Google Releases, ohne dass aus dem Feedback klar wird, warum eigentlich – aber das wird schon.</p>
+      <h3>Eine Pro-Version</h3>
+      <p>Weil ich ohnehin gerade dabei bin, eine echte Android-App zu bauen, habe ich mich entschieden, eine Pro-Version an den Start zu bringen. Die App ist so nischig, dass ich im Leben nicht erwarte, damit jemals Geld zu verdienen. Es geht darum, dass diejenigen, die mich gerne dabei unterstützen wollen, die laufenden Kosten des Projekts zu decken – weil der Service ihnen bei der Route mit ihrem Anhänger hilft –, eine leicht zugängliche Möglichkeit dafür finden. Denn es mag nicht verwundern, dass so ein Projekt nicht kostenneutral läuft (Claude, Impressum, bald auch Datenbanken …). Da kommt etwas zusammen.</p>
+      <p>Dazu plane ich zwei Optionen:</p>
+      <ul>
+        <li>ein monatlich kündbares Abo für den längeren Roadtrip (5 € pro Monat) und</li>
+        <li>eine einmalige Buchung für vier Wochen (5 €, es muss nichts gekündigt werden) für den normalen Urlaub.</li>
+      </ul>
+      <p>Alle jetzigen Funktionen bleiben in der normalen Version erhalten. Die Pro-Version bekommt aber besondere Extras: volle Android-Auto-Integration und eine Routenplanung in der App, die sich an verschiedene Navis weiterschicken lässt. Bei Android Auto kann dann der Inhalt des Widgets in der Seitenleiste angezeigt und als Zwischenstopp in die Route übernommen werden. Die Roadmap dafür steht, und einiges läuft bei mir auch schon lokal. Der Flaschenhals ist gerade Google. Später ist noch eine volle Integration in Android Automotive für Polestar, Volvo, Renault usw. geplant, aber das ist in der Entwicklung hakelig und wird noch auf sich warten lassen.</p>
+      <h3>So könnt ihr helfen</h3>
+      <p>Im Moment könnt ihr mich unterstützen, indem ihr am Alpha-Test teilnehmt: zuerst der <a href="https://groups.google.com/g/gespann-lader-tester" rel="noopener">Google-Gruppe für Tester</a> beitreten, dann über <a href="https://play.google.com/apps/testing/de.gespannlader.app" rel="noopener">Google Play am Test teilnehmen</a>. In der Beta-Phase werden die Pro-Funktionen noch kostenlos sein. Und ich plane, im März eine Freischaltung über Google Play an den Start zu bringen.</p>
+      <p>Stefan Weißhampel</p>
+    </article>
+  </div>
+</section>
+
+
 <section class="band contact" id="kontakt" aria-labelledby="k-h">
   <div class="wrap">
     <div>
@@ -345,7 +374,7 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
       <h3>Hosting</h3>
       <p>Die Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie IP-Adresse, Zeitpunkt und aufgerufene Datei, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework, soweit der Anbieter zertifiziert ist, sowie auf Standardvertragsklauseln.</p>
       <h3>Externe Links</h3>
-      <p>Links zu LinkedIn, Verlagen, sehepunkte.de und gespann-lader.de werden erst beim Anklicken aufgerufen. Dann gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
+      <p>Links zu LinkedIn, Google, Verlagen, sehepunkte.de und gespann-lader.de werden erst beim Anklicken aufgerufen. Dann gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
       <h3>Ihre Rechte</h3>
       <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie auf Beschwerde bei einer Aufsichtsbehörde, in Sachsen-Anhalt beim Landesbeauftragten für den Datenschutz.</p>
     </div>
